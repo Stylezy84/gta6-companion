@@ -1,8 +1,8 @@
 {
-  "version": 6,
+  "version": 7,
   "released": "2026-12-19",
-  "items": 588,
-  "pins": 478,
+  "items": 1157,
+  "pins": 942,
   "parts": [
     "android/app-part-001.txt",
     "android/app-part-002.txt",
@@ -12,7 +12,7 @@
     "android/app-part-006.txt",
     "android/app-part-007.txt"
   ],
-  "bytes": 22964753,
-  "sha256": "4a046862c940153c2a448116101d4d403b2bbde388d2cb44968ff04a7d26a7e2",
-  "notes": "Android/Windows content update. Bottom-menu fix: fixed nav, no pull-to-refresh/overscroll, safe-area clearance so the menu stays put in the installed app. Photos embedded full source resolution. Map tiles are bundled locally and never downloaded."
+  "bytes": 23436165,
+  "sha256": "a9a7f886619e091671f059a4d4b84754d9aa6834e8ab65f380ff35eb0c5da57d",
+  "notes": "Android/Windows content update. Big push: 1,157 items / 942 pins, Walkthrough and Funny moments added. Photos embedded full source resolution. Map tiles are bundled locally and never downloaded."
 }
