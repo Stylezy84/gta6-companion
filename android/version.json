@@ -1,16 +1,18 @@
 {
-  "version": 1,
+  "version": 2,
   "released": "2026-12-19",
-  "items": 566,
-  "pins": 457,
+  "items": 588,
+  "pins": 478,
   "parts": [
     "android/app-part-001.txt",
     "android/app-part-002.txt",
     "android/app-part-003.txt",
     "android/app-part-004.txt",
-    "android/app-part-005.txt"
+    "android/app-part-005.txt",
+    "android/app-part-006.txt",
+    "android/app-part-007.txt"
   ],
-  "bytes": 15469448,
-  "sha256": "22d5d0587068d0554d801dc49626dc4fe22d06173a49968a879f82f15bffdd6f",
+  "bytes": 22983273,
+  "sha256": "6f9ab34915e0bc9b12e155de874d38e7ea616f4b3f3aca4827c2649ac08160c3",
   "notes": "Android/Windows content update. Photos embedded full source resolution. Map tiles are bundled locally and never downloaded."
 }
