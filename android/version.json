@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "released": "2026-12-19",
   "items": 588,
   "pins": 478,
@@ -12,7 +12,7 @@
     "android/app-part-006.txt",
     "android/app-part-007.txt"
   ],
-  "bytes": 22984744,
-  "sha256": "7d31fb6d3d26c61e3f9e0310da595eb7752a621b5ffed119e89adb05929002c7",
-  "notes": "Android/Windows content update. Tick-error fix: on-device mirror fallback, server primary, pending push-up. Photos embedded full source resolution. Map tiles are bundled locally and never downloaded."
+  "bytes": 22964490,
+  "sha256": "28057d8448687df398d29bf58b9b6b510385531681c294d74fbea4106c631292",
+  "notes": "Android/Windows content update. Declutter build: circled home text removed, header centred, clear clutter removed. Photos embedded full source resolution. Map tiles are bundled locally and never downloaded."
 }
