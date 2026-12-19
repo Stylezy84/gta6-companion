@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "released": "2026-12-19",
   "items": 588,
   "pins": 478,
@@ -12,7 +12,7 @@
     "android/app-part-006.txt",
     "android/app-part-007.txt"
   ],
-  "bytes": 22983273,
-  "sha256": "6f9ab34915e0bc9b12e155de874d38e7ea616f4b3f3aca4827c2649ac08160c3",
-  "notes": "Android/Windows content update. Photos embedded full source resolution. Map tiles are bundled locally and never downloaded."
+  "bytes": 22982295,
+  "sha256": "bb2be0a9f2a1c2d4009f83adf93e13fb3b03c956d8e492963b321aca49570e6e",
+  "notes": "Android/Windows content update. Logo/photo data-URI fix. Photos embedded full source resolution. Map tiles are bundled locally and never downloaded."
 }
