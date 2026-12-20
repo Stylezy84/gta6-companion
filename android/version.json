@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 10,
   "released": "2026-12-20",
-  "items": 1159,
-  "pins": 943,
+  "items": 1187,
+  "pins": 971,
   "parts": [
     "android/app-part-001.txt",
     "android/app-part-002.txt",
@@ -12,7 +12,7 @@
     "android/app-part-006.txt",
     "android/app-part-007.txt"
   ],
-  "bytes": 23506196,
-  "sha256": "84d8c17947d82c961304acadf1d5df8b65d755385b0196d6a0cf5bcf703a01ad",
-  "notes": "Android/Windows content update. Alien Frenchie + Quick Buck relationship glitch: 1,159 items / 943 pins. Photos embedded full source resolution. Map tiles are bundled locally and never downloaded."
+  "bytes": 23571031,
+  "sha256": "6fed51e297688c1a8681f8b03c50adf6865dc1ae37f9407c1e906f0b83dedcc6",
+  "notes": "Android/Windows content update. Jack of Hearts card set completed pin-by-pin: 1,187 items / 971 pins. Photos embedded full source resolution. Map tiles are bundled locally and never downloaded."
 }
