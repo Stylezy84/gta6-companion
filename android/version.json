@@ -1,5 +1,5 @@
 {
-  "version": 11,
+  "version": 12,
   "released": "2026-12-20",
   "items": 1187,
   "pins": 971,
@@ -10,9 +10,17 @@
     "android/app-part-004.txt",
     "android/app-part-005.txt",
     "android/app-part-006.txt",
-    "android/app-part-007.txt"
+    "android/app-part-007.txt",
+    "android/app-part-008.txt",
+    "android/app-part-009.txt",
+    "android/app-part-010.txt",
+    "android/app-part-011.txt",
+    "android/app-part-012.txt",
+    "android/app-part-013.txt",
+    "android/app-part-014.txt",
+    "android/app-part-015.txt"
   ],
-  "bytes": 23572591,
-  "sha256": "1907e1dffe4e2dd31c6fd01a9b73d732fe400b46efab46c97f1b89c8389d9aad",
-  "notes": "Android/Windows content update. Slim missable-warnings drop-down on Home (collapsed by default). 1,187 items / 971 pins. Photos embedded full source resolution. Map tiles are bundled locally and never downloaded."
+  "bytes": 23573711,
+  "sha256": "78ce1717442256dfe9d2850018cfb990e20aa1d30e48913673ecbc2da812e808",
+  "notes": "Android/Windows content update. Funny Moments purple fix, Home Funny Moments dedupe (one purple card) and Cheats expandable list (collapsed rows, tap to expand photo/details): 1,187 items / 971 pins. Photos embedded full source resolution. Map tiles are bundled locally and never downloaded."
 }
