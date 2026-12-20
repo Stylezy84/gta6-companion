@@ -1,5 +1,5 @@
 {
-  "version": 12,
+  "version": 13,
   "released": "2026-12-20",
   "items": 1187,
   "pins": 971,
@@ -20,7 +20,7 @@
     "android/app-part-014.txt",
     "android/app-part-015.txt"
   ],
-  "bytes": 23573711,
-  "sha256": "78ce1717442256dfe9d2850018cfb990e20aa1d30e48913673ecbc2da812e808",
-  "notes": "Android/Windows content update. Funny Moments purple fix, Home Funny Moments dedupe (one purple card) and Cheats expandable list (collapsed rows, tap to expand photo/details): 1,187 items / 971 pins. Photos embedded full source resolution. Map tiles are bundled locally and never downloaded."
+  "bytes": 23572784,
+  "sha256": "17c251ee93f603e0576c19e1d8f46b24f657d1fcdaca13a0cd1784d99fa5af04",
+  "notes": "Android/Windows content update. Home Funny Moments correction (Extras tile restored, Walkthrough card removed), Cheats expandable list (collapsed rows, tap to expand photo/details): 1,187 items / 971 pins. Photos embedded full source resolution. Map tiles are bundled locally and never downloaded."
 }
