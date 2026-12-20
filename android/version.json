@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "released": "2026-12-20",
   "items": 1187,
   "pins": 971,
@@ -12,7 +12,7 @@
     "android/app-part-006.txt",
     "android/app-part-007.txt"
   ],
-  "bytes": 23571031,
-  "sha256": "6fed51e297688c1a8681f8b03c50adf6865dc1ae37f9407c1e906f0b83dedcc6",
-  "notes": "Android/Windows content update. Jack of Hearts card set completed pin-by-pin: 1,187 items / 971 pins. Photos embedded full source resolution. Map tiles are bundled locally and never downloaded."
+  "bytes": 23572591,
+  "sha256": "1907e1dffe4e2dd31c6fd01a9b73d732fe400b46efab46c97f1b89c8389d9aad",
+  "notes": "Android/Windows content update. Slim missable-warnings drop-down on Home (collapsed by default). 1,187 items / 971 pins. Photos embedded full source resolution. Map tiles are bundled locally and never downloaded."
 }
