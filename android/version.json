@@ -1,7 +1,7 @@
 {
-  "version": 7,
-  "released": "2026-12-19",
-  "items": 1157,
+  "version": 8,
+  "released": "2026-12-20",
+  "items": 1159,
   "pins": 942,
   "parts": [
     "android/app-part-001.txt",
@@ -12,7 +12,7 @@
     "android/app-part-006.txt",
     "android/app-part-007.txt"
   ],
-  "bytes": 23436165,
-  "sha256": "a9a7f886619e091671f059a4d4b84754d9aa6834e8ab65f380ff35eb0c5da57d",
-  "notes": "Android/Windows content update. Big push: 1,157 items / 942 pins, Walkthrough and Funny moments added. Photos embedded full source resolution. Map tiles are bundled locally and never downloaded."
+  "bytes": 23506196,
+  "sha256": "fffca3bbc45cc743d7fba6aab1f33545bb878796422a3534576477d88cc5bdfe",
+  "notes": "Android/Windows content update. Alien Frenchie + Quick Buck relationship glitch: 1,159 items / 942 pins. Photos embedded full source resolution. Map tiles are bundled locally and never downloaded."
 }
