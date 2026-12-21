@@ -1,8 +1,8 @@
 {
-  "version": 16,
+  "version": 17,
   "released": "2026-12-21",
-  "items": 2757,
-  "pins": 2283,
+  "items": 2814,
+  "pins": 2340,
   "parts": [
     "android/app-part-001.txt",
     "android/app-part-002.txt",
@@ -33,7 +33,7 @@
     "android/app-part-027.txt",
     "android/app-part-028.txt"
   ],
-  "bytes": 44040306,
-  "sha256": "27182f8c4dbe9f72943af8bf05f13166ba92b03ad5a83e491baaad4308f69ea2",
-  "notes": "Android/Windows content update. Deep dive 3: all 281 standouts + 108 WAiNK named and tickable, 944-place encyclopedia, 160 vehicle register fees, all 130 weapon variants located, a real photo on every item/entry/pin (specific or captioned representative): 2,757 items / 2,283 pins. Credits in Extras. Patch checked 21 Dec, still 1.003.001. Map tiles are bundled locally and never downloaded."
+  "bytes": 44175055,
+  "sha256": "a9f9b6926ab4076141f7516f73d512881b2eda3a29650d1dd52f8559c467c466",
+  "notes": "Android/Windows content update. Emergency & public services: every police/sheriff/highway patrol/NOOSE/customs, Coast Guard (3), hospital/clinic/vet, fire (17), military (naval 0, air force 1 Maroon Key, army 0), prison/court, civic/post, ranger/visitor, utility and impound (11) property in one Guide grouping \u2014 57 new tickable items/pins, existing police 19/hospitals 10/fire 17 regrouped not duplicated, DISPUTED flags and honest gaps card in-app: 2,814 items / 2,340 pins. Credits in Extras. Patch checked 21 Dec, still 1.003.001. Map tiles are bundled locally and never downloaded."
 }
