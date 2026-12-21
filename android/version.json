@@ -1,8 +1,8 @@
 {
-  "version": 13,
-  "released": "2026-12-20",
-  "items": 1187,
-  "pins": 971,
+  "version": 14,
+  "released": "2026-12-21",
+  "items": 1201,
+  "pins": 985,
   "parts": [
     "android/app-part-001.txt",
     "android/app-part-002.txt",
@@ -20,7 +20,7 @@
     "android/app-part-014.txt",
     "android/app-part-015.txt"
   ],
-  "bytes": 23572784,
-  "sha256": "17c251ee93f603e0576c19e1d8f46b24f657d1fcdaca13a0cd1784d99fa5af04",
-  "notes": "Android/Windows content update. Home Funny Moments correction (Extras tile restored, Walkthrough card removed), Cheats expandable list (collapsed rows, tap to expand photo/details): 1,187 items / 971 pins. Photos embedded full source resolution. Map tiles are bundled locally and never downloaded."
+  "bytes": 23600869,
+  "sha256": "8cc62702fa7ed635545d099dca797a50be87cfe49a230c41c5fbabe279fb6c53",
+  "notes": "Android/Windows content update. Delights Dancers card set complete pin-by-pin (14 new cards, Amber/Nevaeh flagged disputed yellow-box): 1,201 items / 985 pins. Patch checked 21 Dec, still 1.003.001. Photos embedded full source resolution. Map tiles are bundled locally and never downloaded."
 }
