@@ -2,11 +2,11 @@
 
 A free, fan-made companion app for GTA 6 — **Developed by Stylezy**.
 
-- Interactive Leonida map (zoom to 200x) with 1,643 pins: hidden weapons,
+- Interactive Leonida map (zoom to 200x) with 2,283 pins: hidden weapons,
   cash stashes, rare cars, garages & homes, secrets, collectibles,
   side missions, robberies, stunt jumps, activities & races, places &
   interiors, missables and working glitches.
-- 2,451-item tick-off checklist, walkthrough, funny moments, cheats,
+- 2,757-item tick-off checklist, walkthrough, funny moments, cheats,
   achievements, choices, money planner, route planner and ticks backup.
 - Pin cards carry in-game screenshots, credited in the Extras Credits section.
 - Ticks save in your browser. Log in (Sync button) to sync the same
