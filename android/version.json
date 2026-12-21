@@ -1,8 +1,8 @@
 {
-  "version": 15,
+  "version": 16,
   "released": "2026-12-21",
-  "items": 2451,
-  "pins": 1643,
+  "items": 2757,
+  "pins": 2283,
   "parts": [
     "android/app-part-001.txt",
     "android/app-part-002.txt",
@@ -20,9 +20,20 @@
     "android/app-part-014.txt",
     "android/app-part-015.txt",
     "android/app-part-016.txt",
-    "android/app-part-017.txt"
+    "android/app-part-017.txt",
+    "android/app-part-018.txt",
+    "android/app-part-019.txt",
+    "android/app-part-020.txt",
+    "android/app-part-021.txt",
+    "android/app-part-022.txt",
+    "android/app-part-023.txt",
+    "android/app-part-024.txt",
+    "android/app-part-025.txt",
+    "android/app-part-026.txt",
+    "android/app-part-027.txt",
+    "android/app-part-028.txt"
   ],
-  "bytes": 25633431,
-  "sha256": "f85497d658bb9b19a356963fd9a2ec3790aad1e8ef86f9efeac566eb90acfd32",
-  "notes": "Android/Windows content update. Big deep-dive build: Guide/Encyclopedia (vehicles, weapons, animals, people, secrets & places), sports cards, animals, secrets/WAiNK/codes: 2,451 items / 1,643 pins. Credits in Extras. Patch checked 21 Dec, still 1.003.001. Photos embedded full source resolution. Map tiles are bundled locally and never downloaded."
+  "bytes": 44040306,
+  "sha256": "27182f8c4dbe9f72943af8bf05f13166ba92b03ad5a83e491baaad4308f69ea2",
+  "notes": "Android/Windows content update. Deep dive 3: all 281 standouts + 108 WAiNK named and tickable, 944-place encyclopedia, 160 vehicle register fees, all 130 weapon variants located, a real photo on every item/entry/pin (specific or captioned representative): 2,757 items / 2,283 pins. Credits in Extras. Patch checked 21 Dec, still 1.003.001. Map tiles are bundled locally and never downloaded."
 }
