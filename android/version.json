@@ -1,8 +1,8 @@
 {
-  "version": 14,
+  "version": 15,
   "released": "2026-12-21",
-  "items": 1201,
-  "pins": 985,
+  "items": 2451,
+  "pins": 1643,
   "parts": [
     "android/app-part-001.txt",
     "android/app-part-002.txt",
@@ -18,9 +18,11 @@
     "android/app-part-012.txt",
     "android/app-part-013.txt",
     "android/app-part-014.txt",
-    "android/app-part-015.txt"
+    "android/app-part-015.txt",
+    "android/app-part-016.txt",
+    "android/app-part-017.txt"
   ],
-  "bytes": 23600869,
-  "sha256": "8cc62702fa7ed635545d099dca797a50be87cfe49a230c41c5fbabe279fb6c53",
-  "notes": "Android/Windows content update. Delights Dancers card set complete pin-by-pin (14 new cards, Amber/Nevaeh flagged disputed yellow-box): 1,201 items / 985 pins. Patch checked 21 Dec, still 1.003.001. Photos embedded full source resolution. Map tiles are bundled locally and never downloaded."
+  "bytes": 25633431,
+  "sha256": "f85497d658bb9b19a356963fd9a2ec3790aad1e8ef86f9efeac566eb90acfd32",
+  "notes": "Android/Windows content update. Big deep-dive build: Guide/Encyclopedia (vehicles, weapons, animals, people, secrets & places), sports cards, animals, secrets/WAiNK/codes: 2,451 items / 1,643 pins. Credits in Extras. Patch checked 21 Dec, still 1.003.001. Photos embedded full source resolution. Map tiles are bundled locally and never downloaded."
 }
