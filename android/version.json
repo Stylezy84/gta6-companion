@@ -1,5 +1,5 @@
 {
-  "version": 18,
+  "version": 19,
   "released": "2026-12-22",
   "items": 2814,
   "pins": 2340,
@@ -33,7 +33,7 @@
     "android/app-part-027.txt",
     "android/app-part-028.txt"
   ],
-  "bytes": 44180463,
-  "sha256": "09db071a0fc86eb212abcc2df9f190e7ceaa37261cf5f658e2b6ef1c7ca7f5f0",
-  "notes": "Android/Windows content update. Military bases priority hunt checked 22 Dec: NO new verified base \u2014 naval 0, army 0, National Guard 0, missile/SAM 0, visitable space launch 0; Mile Zero sole full base (naval-modelled only), Maroon Key only Air Force station, Coast Guard 3. Enriched in place (Mile Zero access/vehicles/wanted DISPUTED, Maroon Key Buzzard DISPUTED, three Coast Guard stations with heli/story DISPUTED flags, Riquezas radome, gaps card naming Fort Baxter/SERA Space Center/Blacksite SAM fakes): counts unchanged 2,814 items / 2,340 pins, ticks preserved. Credits in Extras. Map tiles are bundled locally and never downloaded."
+  "bytes": 44102377,
+  "sha256": "78a0c3822a3d79cc4ad4a8eec304c8fafa1317f1280cf89057ca4e2842ec89a2",
+  "notes": "Android/Windows content update. Pin precision pass 22 Dec (Wayne: make all pins precise): 1,366 approximate pins upgraded to property pins on the named building/property/structure (179 re-centred onto our own map label for that building, 127 remaining approximate pins label-centred with a tighter honest radius). Final precision: 77 exact spots / 1,465 property / 798 approximate (incl. 46 index). Remaining approximate kept honest where disputed, random/roaming, route/method, large site, cluster/duplicate or area-only \u2014 each card flags the reason, DISPUTED shown on the badge. Counts unchanged 2,814 items / 2,340 pins, ids/ticks preserved, no rival pin database or coordinates copied, photos untouched. Credits in Extras. Map tiles are bundled locally and never downloaded."
 }
