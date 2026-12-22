@@ -1,5 +1,5 @@
 {
-  "version": 19,
+  "version": 20,
   "released": "2026-12-22",
   "items": 2814,
   "pins": 2340,
@@ -33,7 +33,7 @@
     "android/app-part-027.txt",
     "android/app-part-028.txt"
   ],
-  "bytes": 44102377,
-  "sha256": "78a0c3822a3d79cc4ad4a8eec304c8fafa1317f1280cf89057ca4e2842ec89a2",
-  "notes": "Android/Windows content update. Pin precision pass 22 Dec (Wayne: make all pins precise): 1,366 approximate pins upgraded to property pins on the named building/property/structure (179 re-centred onto our own map label for that building, 127 remaining approximate pins label-centred with a tighter honest radius). Final precision: 77 exact spots / 1,465 property / 798 approximate (incl. 46 index). Remaining approximate kept honest where disputed, random/roaming, route/method, large site, cluster/duplicate or area-only \u2014 each card flags the reason, DISPUTED shown on the badge. Counts unchanged 2,814 items / 2,340 pins, ids/ticks preserved, no rival pin database or coordinates copied, photos untouched. Credits in Extras. Map tiles are bundled locally and never downloaded."
+  "bytes": 44785263,
+  "sha256": "985419e4fe9f0401360ec4ed4b58370ab7a92838aea7d9a53b7ae82fcdc7e6c5",
+  "notes": "Android/Windows content update. Photo correction 22 Dec (Wayne: right photo or no photo): every representative/fallback photo, REP badge and prefix/category stand-in removed; cards show a photo only where a verified photo of that exact subject exists, otherwise clean text-only. Corrected to specific: 50 standard weapons base models, 256/257 animals in-game log entries, 138 people own faces, all 15 No Flusher tags, exact places/secrets/cards where verified. Migraine/Faded Glory cheats text-only. Counts unchanged 2,814 items / 2,340 pins; pin precision unchanged 77 exact / 1,465 property / 798 approximate; ticks preserved. Credits in Extras only. Map tiles bundled locally, never downloaded."
 }
