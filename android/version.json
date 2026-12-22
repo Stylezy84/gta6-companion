@@ -1,6 +1,6 @@
 {
-  "version": 17,
-  "released": "2026-12-21",
+  "version": 18,
+  "released": "2026-12-22",
   "items": 2814,
   "pins": 2340,
   "parts": [
@@ -33,7 +33,7 @@
     "android/app-part-027.txt",
     "android/app-part-028.txt"
   ],
-  "bytes": 44175055,
-  "sha256": "a9f9b6926ab4076141f7516f73d512881b2eda3a29650d1dd52f8559c467c466",
-  "notes": "Android/Windows content update. Emergency & public services: every police/sheriff/highway patrol/NOOSE/customs, Coast Guard (3), hospital/clinic/vet, fire (17), military (naval 0, air force 1 Maroon Key, army 0), prison/court, civic/post, ranger/visitor, utility and impound (11) property in one Guide grouping \u2014 57 new tickable items/pins, existing police 19/hospitals 10/fire 17 regrouped not duplicated, DISPUTED flags and honest gaps card in-app: 2,814 items / 2,340 pins. Credits in Extras. Patch checked 21 Dec, still 1.003.001. Map tiles are bundled locally and never downloaded."
+  "bytes": 44180463,
+  "sha256": "09db071a0fc86eb212abcc2df9f190e7ceaa37261cf5f658e2b6ef1c7ca7f5f0",
+  "notes": "Android/Windows content update. Military bases priority hunt checked 22 Dec: NO new verified base \u2014 naval 0, army 0, National Guard 0, missile/SAM 0, visitable space launch 0; Mile Zero sole full base (naval-modelled only), Maroon Key only Air Force station, Coast Guard 3. Enriched in place (Mile Zero access/vehicles/wanted DISPUTED, Maroon Key Buzzard DISPUTED, three Coast Guard stations with heli/story DISPUTED flags, Riquezas radome, gaps card naming Fort Baxter/SERA Space Center/Blacksite SAM fakes): counts unchanged 2,814 items / 2,340 pins, ticks preserved. Credits in Extras. Map tiles are bundled locally and never downloaded."
 }
