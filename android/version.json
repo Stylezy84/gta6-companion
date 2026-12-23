@@ -1,8 +1,8 @@
 {
-  "version": 20,
-  "released": "2026-12-22",
-  "items": 2814,
-  "pins": 2340,
+  "version": 21,
+  "released": "2026-12-23",
+  "items": 2829,
+  "pins": 2352,
   "parts": [
     "android/app-part-001.txt",
     "android/app-part-002.txt",
@@ -31,9 +31,10 @@
     "android/app-part-025.txt",
     "android/app-part-026.txt",
     "android/app-part-027.txt",
-    "android/app-part-028.txt"
+    "android/app-part-028.txt",
+    "android/app-part-029.txt"
   ],
-  "bytes": 44785263,
-  "sha256": "985419e4fe9f0401360ec4ed4b58370ab7a92838aea7d9a53b7ae82fcdc7e6c5",
-  "notes": "Android/Windows content update. Photo correction 22 Dec (Wayne: right photo or no photo): every representative/fallback photo, REP badge and prefix/category stand-in removed; cards show a photo only where a verified photo of that exact subject exists, otherwise clean text-only. Corrected to specific: 50 standard weapons base models, 256/257 animals in-game log entries, 138 people own faces, all 15 No Flusher tags, exact places/secrets/cards where verified. Migraine/Faded Glory cheats text-only. Counts unchanged 2,814 items / 2,340 pins; pin precision unchanged 77 exact / 1,465 property / 798 approximate; ticks preserved. Credits in Extras only. Map tiles bundled locally, never downloaded."
+  "bytes": 44805251,
+  "sha256": "35f69bec1ec1e459e420af1b9feae148f8f2b882e2c723af193778655061ba1a",
+  "notes": "Android/Windows content update 23 Dec: daily deep dive, all categories, military priority (still naval 0 / army 0 / National Guard 0 verified; NOOSE six-star detail added). +15 items / +12 pins -> 2,829 / 2,352: Domestobot standalone pin, Giorgio rainbow Zorrusso, ghost bag glitch, Capri Cat Garage, Room 14 cats, Clip & Fade specs, Birds Aren't Real shack, Vault stairs DISPUTED, Sheriff Bison, Moreau Street Blazer, Belville simulation resident, Honest Abe extra, Waxman Coast Guard loot run, military gaps update, Police Cat DISPUTED. Ticks preserved, append-only. Right photo or none; credits in Extras only. Map tiles bundled locally, never downloaded."
 }
