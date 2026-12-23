@@ -1,5 +1,5 @@
-// GTA 6 Companion service worker v21 — cache app shell, runtime-cache viewed map tiles/photos.
-var CACHE='gta6-companion-v21';
+// GTA 6 Companion service worker v22 — cache app shell, runtime-cache viewed map tiles/photos.
+var CACHE='gta6-companion-v22';
 var SHELL=['./','./index.html','./manifest.json','./icon-180.svg','./icon-192.svg','./icon-512.svg'];
 self.addEventListener('install',function(e){e.waitUntil(caches.open(CACHE).then(function(c){return c.addAll(SHELL)}).then(function(){return self.skipWaiting()}))});
 self.addEventListener('activate',function(e){e.waitUntil(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return k!==CACHE}).map(function(k){return caches.delete(k)}))}).then(function(){return self.clients.claim()}))});
