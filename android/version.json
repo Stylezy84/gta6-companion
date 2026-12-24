@@ -1,8 +1,8 @@
 {
-  "version": 21,
-  "released": "2026-12-23",
-  "items": 2829,
-  "pins": 2352,
+  "version": 22,
+  "released": "2026-12-24",
+  "items": 2844,
+  "pins": 2363,
   "parts": [
     "android/app-part-001.txt",
     "android/app-part-002.txt",
@@ -34,7 +34,7 @@
     "android/app-part-028.txt",
     "android/app-part-029.txt"
   ],
-  "bytes": 44805251,
-  "sha256": "35f69bec1ec1e459e420af1b9feae148f8f2b882e2c723af193778655061ba1a",
-  "notes": "Android/Windows content update 23 Dec: daily deep dive, all categories, military priority (still naval 0 / army 0 / National Guard 0 verified; NOOSE six-star detail added). +15 items / +12 pins -> 2,829 / 2,352: Domestobot standalone pin, Giorgio rainbow Zorrusso, ghost bag glitch, Capri Cat Garage, Room 14 cats, Clip & Fade specs, Birds Aren't Real shack, Vault stairs DISPUTED, Sheriff Bison, Moreau Street Blazer, Belville simulation resident, Honest Abe extra, Waxman Coast Guard loot run, military gaps update, Police Cat DISPUTED. Ticks preserved, append-only. Right photo or none; credits in Extras only. Map tiles bundled locally, never downloaded."
+  "bytes": 44835618,
+  "sha256": "1850b114b2bc4e028890bb3b43fc7fc5d7897c1fa32d4ef1c79e969cac98dc92",
+  "notes": "Android/Windows content update 24 Dec: daily deep dive, all categories, military priority (still naval 0 / army 0 / National Guard 0 verified), Wayne horror hunt + SCOOP containers check. +15 items / +11 pins -> 2,844 / 2,363: Mannequin House/Town, robot graveyard, Swamp Witch, horror index (possessed car = Christine, separate from La Llorona), Burning Cypher + Monster Futo standalone SCOOP (15 of 17 already in), CONSUME signs, Buckskin sign puzzle, Trash Island, Madd Dogg clerk, caged Sphynx cat, Southpoint Patriot, UNVERIFIED cut-vehicles datamine, military gaps update. No new patch (1.003.001). Ticks preserved, append-only. Right photo or none; credits in Extras only. Map tiles bundled locally, never downloaded."
 }
