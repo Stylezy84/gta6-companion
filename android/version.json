@@ -1,5 +1,5 @@
 {
-  "version": 22,
+  "version": 23,
   "released": "2026-12-24",
   "items": 2844,
   "pins": 2363,
@@ -34,7 +34,7 @@
     "android/app-part-028.txt",
     "android/app-part-029.txt"
   ],
-  "bytes": 44835618,
-  "sha256": "1850b114b2bc4e028890bb3b43fc7fc5d7897c1fa32d4ef1c79e969cac98dc92",
-  "notes": "Android/Windows content update 24 Dec: daily deep dive, all categories, military priority (still naval 0 / army 0 / National Guard 0 verified), Wayne horror hunt + SCOOP containers check. +15 items / +11 pins -> 2,844 / 2,363: Mannequin House/Town, robot graveyard, Swamp Witch, horror index (possessed car = Christine, separate from La Llorona), Burning Cypher + Monster Futo standalone SCOOP (15 of 17 already in), CONSUME signs, Buckskin sign puzzle, Trash Island, Madd Dogg clerk, caged Sphynx cat, Southpoint Patriot, UNVERIFIED cut-vehicles datamine, military gaps update. No new patch (1.003.001). Ticks preserved, append-only. Right photo or none; credits in Extras only. Map tiles bundled locally, never downloaded."
+  "bytes": 44839646,
+  "sha256": "6a6235404d4355dbc446db69ec84ef0cb9802915f04c74ca7e20dcc3efd86a1e",
+  "notes": "Android/Windows content update 24 Dec (extra same-day v23, Wayne: push it now): Horror is now its own section 19 in the Checklist (By category, plus one-tap Horror chip; search 'horror' finds all 74 horror entries cross-listed by id). Items keep original section/id/pin/photo, so ticks and counts unchanged: 2,844 items / 2,363 pins. Includes Christine, La Llorona, Mannequin House/Town, robot graveyard, Swamp Witch and the horror index. Guide photos fixed on desktop: full uncropped natural proportions (was object-cover thin blurred slice). Belpoint pins corrected: 7 ocean outliers moved onto Belpoint Island (approximate where unverified). Ticks preserved. Right photo or none; credits in Extras only. Map tiles bundled locally, never downloaded."
 }
