@@ -1,8 +1,8 @@
 {
-  "version": 23,
-  "released": "2026-12-24",
-  "items": 2844,
-  "pins": 2363,
+  "version": 24,
+  "released": "2026-12-25",
+  "items": 2857,
+  "pins": 2373,
   "parts": [
     "android/app-part-001.txt",
     "android/app-part-002.txt",
@@ -34,7 +34,7 @@
     "android/app-part-028.txt",
     "android/app-part-029.txt"
   ],
-  "bytes": 44839646,
-  "sha256": "6a6235404d4355dbc446db69ec84ef0cb9802915f04c74ca7e20dcc3efd86a1e",
-  "notes": "Android/Windows content update 24 Dec (extra same-day v23, Wayne: push it now): Horror is now its own section 19 in the Checklist (By category, plus one-tap Horror chip; search 'horror' finds all 74 horror entries cross-listed by id). Items keep original section/id/pin/photo, so ticks and counts unchanged: 2,844 items / 2,363 pins. Includes Christine, La Llorona, Mannequin House/Town, robot graveyard, Swamp Witch and the horror index. Guide photos fixed on desktop: full uncropped natural proportions (was object-cover thin blurred slice). Belpoint pins corrected: 7 ocean outliers moved onto Belpoint Island (approximate where unverified). Ticks preserved. Right photo or none; credits in Extras only. Map tiles bundled locally, never downloaded."
+  "bytes": 44867236,
+  "sha256": "d3e87b8f96f090334696841ae2f781c75e05225f1abca163c9328f7c850c35cd",
+  "notes": "Android/Windows content update 25 Dec (v24 daily deep dive): 13 new cards and 10 new pins, 2,857 items / 2,373 pins, ticks preserved. New: vehicle rentals category, One-Eyed Willie's Mystery Paint Job with Christmas Dubsta Santa livery, President Russo plaque epilogue, Manifest Canyon hideout cave (Horror section now 75), locked street race car and Split Up glitches, cut Story Recap datamine (UNVERIFIED), skull bandana missable, flamingo truck respawn (REPORTED), Little Cuba toilet-tank cash (DISPUTED), Emperor Sultan and Buckingham Swift spawns (REPORTED). Military hunt 25 Dec: still no verified naval, army or National Guard base; no new patch, no official Christmas event. Right photo or none; credits in Extras only. Map tiles bundled locally, never downloaded."
 }
