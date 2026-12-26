@@ -1,8 +1,8 @@
 {
-  "version": 24,
-  "released": "2026-12-25",
-  "items": 2857,
-  "pins": 2373,
+  "version": 25,
+  "released": "2026-12-26",
+  "items": 2869,
+  "pins": 2380,
   "parts": [
     "android/app-part-001.txt",
     "android/app-part-002.txt",
@@ -34,7 +34,7 @@
     "android/app-part-028.txt",
     "android/app-part-029.txt"
   ],
-  "bytes": 44867236,
-  "sha256": "d3e87b8f96f090334696841ae2f781c75e05225f1abca163c9328f7c850c35cd",
-  "notes": "Android/Windows content update 25 Dec (v24 daily deep dive): 13 new cards and 10 new pins, 2,857 items / 2,373 pins, ticks preserved. New: vehicle rentals category, One-Eyed Willie's Mystery Paint Job with Christmas Dubsta Santa livery, President Russo plaque epilogue, Manifest Canyon hideout cave (Horror section now 75), locked street race car and Split Up glitches, cut Story Recap datamine (UNVERIFIED), skull bandana missable, flamingo truck respawn (REPORTED), Little Cuba toilet-tank cash (DISPUTED), Emperor Sultan and Buckingham Swift spawns (REPORTED). Military hunt 25 Dec: still no verified naval, army or National Guard base; no new patch, no official Christmas event. Right photo or none; credits in Extras only. Map tiles bundled locally, never downloaded."
+  "bytes": 44892314,
+  "sha256": "878074b9faa10b06781315b7bdd2cd39edd5b06edbd8fa5800446c31a878883a",
+  "notes": "Android/Windows content update 26 Dec (v25 daily deep dive): 12 new cards and 7 new pins, 2,869 items / 2,380 pins, ticks preserved. New: Prologue escape and invisible arms/torso glitches, aged-double encounter Port Gellhorn (REPORTED), Dre'Quan widebody Dubsta missable (timing DISPUTED), secret clothing pickups and hidden shop clothing (REPORTED). Military hunt 26 Dec: still no verified naval, army or National Guard base; no new patch (1.003.001). Right photo or none; credits in Extras only. Map tiles bundled locally, never downloaded."
 }
