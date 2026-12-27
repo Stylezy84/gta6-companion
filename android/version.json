@@ -1,8 +1,8 @@
 {
-  "version": 25,
-  "released": "2026-12-26",
-  "items": 2869,
-  "pins": 2380,
+  "version": 26,
+  "released": "2026-12-27",
+  "items": 2883,
+  "pins": 2385,
   "parts": [
     "android/app-part-001.txt",
     "android/app-part-002.txt",
@@ -34,7 +34,7 @@
     "android/app-part-028.txt",
     "android/app-part-029.txt"
   ],
-  "bytes": 44892314,
-  "sha256": "878074b9faa10b06781315b7bdd2cd39edd5b06edbd8fa5800446c31a878883a",
-  "notes": "Android/Windows content update 26 Dec (v25 daily deep dive): 12 new cards and 7 new pins, 2,869 items / 2,380 pins, ticks preserved. New: Prologue escape and invisible arms/torso glitches, aged-double encounter Port Gellhorn (REPORTED), Dre'Quan widebody Dubsta missable (timing DISPUTED), secret clothing pickups and hidden shop clothing (REPORTED). Military hunt 26 Dec: still no verified naval, army or National Guard base; no new patch (1.003.001). Right photo or none; credits in Extras only. Map tiles bundled locally, never downloaded."
+  "bytes": 44914760,
+  "sha256": "7efccaa60d394c1c8240091daf34a985151d9e8816424ed27060b7a72d7ad271",
+  "notes": "Android/Windows content update 27 Dec (v26 daily deep dive): 14 new cards and 5 new pins, 2,883 items / 2,385 pins, ticks preserved. New: prison-escape/flipped-vehicle/bucket-truck/flying-BMX glitches, Donnie's Stash and LeVaughn (REPORTED), Senator Mask, wishing-well painting, Ratface display, LIV AS1 Blista and Backroom Weed Front. Military hunt 27 Dec: still no verified naval, army or National Guard base; no new patch (1.003.001). Right photo or none; credits in Extras only. Map tiles bundled locally, never downloaded."
 }
