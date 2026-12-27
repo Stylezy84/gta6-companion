@@ -10,7 +10,7 @@ A free, fan-made companion app for GTA 6 — **Developed by Stylezy**.
   patrol/NOOSE/customs, Coast Guard, hospitals/clinics/vets, fire, military
   (naval 0 / air force 1 / army 0), prisons/courts, civic/post,
   ranger/visitor centres, utilities and vehicle impounds.
-- 2,844-item tick-off checklist, walkthrough, funny moments, cheats,
+- 2,883-item tick-off checklist, walkthrough, funny moments, cheats,
   achievements, choices, money planner, route planner and ticks backup.
 - Cards show a photo only where a verified photo of that exact subject
   exists — otherwise clean text-only (no representative photos). Credits
