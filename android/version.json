@@ -1,8 +1,8 @@
 {
-  "version": 26,
-  "released": "2026-12-27",
-  "items": 2883,
-  "pins": 2385,
+  "version": 27,
+  "released": "2026-12-28",
+  "items": 2901,
+  "pins": 2394,
   "parts": [
     "android/app-part-001.txt",
     "android/app-part-002.txt",
@@ -34,7 +34,7 @@
     "android/app-part-028.txt",
     "android/app-part-029.txt"
   ],
-  "bytes": 44914760,
-  "sha256": "7efccaa60d394c1c8240091daf34a985151d9e8816424ed27060b7a72d7ad271",
-  "notes": "Android/Windows content update 27 Dec (v26 daily deep dive): 14 new cards and 5 new pins, 2,883 items / 2,385 pins, ticks preserved. New: prison-escape/flipped-vehicle/bucket-truck/flying-BMX glitches, Donnie's Stash and LeVaughn (REPORTED), Senator Mask, wishing-well painting, Ratface display, LIV AS1 Blista and Backroom Weed Front. Military hunt 27 Dec: still no verified naval, army or National Guard base; no new patch (1.003.001). Right photo or none; credits in Extras only. Map tiles bundled locally, never downloaded."
+  "bytes": 44950605,
+  "sha256": "708de75a6fd3b3267bdf3ea943bb19a334bf68df7c641abf7c4aa71a0f48739b",
+  "notes": "Android/Windows content update 28 Dec (v27 daily deep dive): 18 new cards and 9 new pins, 2,901 items / 2,394 pins, ticks preserved. New: hot dog stash-bag dupe, Mile Zero APC extraction (REPORTED), three gang ops, Cone Castle clothes, Raul sunglasses, tall-grass horror, Dolores, Hardtop Comet S2 and Yours Elegy (REPORTED). Military hunt 28 Dec: still no verified naval, army or National Guard base; no new patch (1.003.001). Right photo or none; credits in Extras only. Map tiles bundled locally, never downloaded."
 }
