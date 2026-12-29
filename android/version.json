@@ -1,8 +1,8 @@
 {
-  "version": 27,
-  "released": "2026-12-28",
-  "items": 2901,
-  "pins": 2394,
+  "version": 28,
+  "released": "2026-12-29",
+  "items": 2911,
+  "pins": 2398,
   "parts": [
     "android/app-part-001.txt",
     "android/app-part-002.txt",
@@ -34,7 +34,7 @@
     "android/app-part-028.txt",
     "android/app-part-029.txt"
   ],
-  "bytes": 44950605,
-  "sha256": "708de75a6fd3b3267bdf3ea943bb19a334bf68df7c641abf7c4aa71a0f48739b",
-  "notes": "Android/Windows content update 28 Dec (v27 daily deep dive): 18 new cards and 9 new pins, 2,901 items / 2,394 pins, ticks preserved. New: hot dog stash-bag dupe, Mile Zero APC extraction (REPORTED), three gang ops, Cone Castle clothes, Raul sunglasses, tall-grass horror, Dolores, Hardtop Comet S2 and Yours Elegy (REPORTED). Military hunt 28 Dec: still no verified naval, army or National Guard base; no new patch (1.003.001). Right photo or none; credits in Extras only. Map tiles bundled locally, never downloaded."
+  "bytes": 44972760,
+  "sha256": "972fab1fb8d902e32eadc849fecd6b33edbb5d9da3b494fa89454c82b702c073",
+  "notes": "Android/Windows content update 29 Dec (v28 daily deep dive): 10 new cards and 4 new pins, 2,911 items / 2,398 pins, ticks preserved. New: scam call centre (location DISPUTED), CribCrash rentals, Zach camera horror at Starlet Motel, Thrax Sport Hood Lights glitch, two Christmas SCOOP containers. Military hunt 29 Dec: still no verified naval, army or National Guard base; no new patch (1.003.001, 1.004 fake). Right photo or none; credits in Extras only. Map tiles bundled locally, never downloaded."
 }
