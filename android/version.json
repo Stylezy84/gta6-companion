@@ -1,8 +1,8 @@
 {
-  "version": 28,
-  "released": "2026-12-29",
-  "items": 2911,
-  "pins": 2398,
+  "version": 29,
+  "released": "2026-12-30",
+  "items": 2920,
+  "pins": 2403,
   "parts": [
     "android/app-part-001.txt",
     "android/app-part-002.txt",
@@ -34,7 +34,7 @@
     "android/app-part-028.txt",
     "android/app-part-029.txt"
   ],
-  "bytes": 44972760,
-  "sha256": "972fab1fb8d902e32eadc849fecd6b33edbb5d9da3b494fa89454c82b702c073",
-  "notes": "Android/Windows content update 29 Dec (v28 daily deep dive): 10 new cards and 4 new pins, 2,911 items / 2,398 pins, ticks preserved. New: scam call centre (location DISPUTED), CribCrash rentals, Zach camera horror at Starlet Motel, Thrax Sport Hood Lights glitch, two Christmas SCOOP containers. Military hunt 29 Dec: still no verified naval, army or National Guard base; no new patch (1.003.001, 1.004 fake). Right photo or none; credits in Extras only. Map tiles bundled locally, never downloaded."
+  "bytes": 44999893,
+  "sha256": "b15913493b56c00d19dfae831af7126cf8d71a58f6f61fc7983a5ab9c75d9e78",
+  "notes": "Android/Windows content update 30 Dec (v29 daily deep dive): 9 new cards and 5 new pins, 2,920 items / 2,403 pins, ticks preserved. New: boat stash-bag dupe, pink pig police car, Wasted death-switch, Mugging Spree route, Zach fourth victim, Tenebrae Lux shadow, Coil Raiden trap, tourist camera. Military hunt 30 Dec: still no verified naval, army or National Guard base; no new patch (1.003.001, 1.004 fake); swamp witch south of Hamlet, precise pin not verifiable; code 1999 lab real, Cuba expansion unverified. Right photo or none; credits in Extras only. Map tiles bundled locally, never downloaded."
 }
