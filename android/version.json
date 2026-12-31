@@ -1,8 +1,8 @@
 {
-  "version": 29,
-  "released": "2026-12-30",
-  "items": 2920,
-  "pins": 2403,
+  "version": 30,
+  "released": "2026-12-31",
+  "items": 2938,
+  "pins": 2411,
   "parts": [
     "android/app-part-001.txt",
     "android/app-part-002.txt",
@@ -34,7 +34,7 @@
     "android/app-part-028.txt",
     "android/app-part-029.txt"
   ],
-  "bytes": 44999893,
-  "sha256": "b15913493b56c00d19dfae831af7126cf8d71a58f6f61fc7983a5ab9c75d9e78",
-  "notes": "Android/Windows content update 30 Dec (v29 daily deep dive): 9 new cards and 5 new pins, 2,920 items / 2,403 pins, ticks preserved. New: boat stash-bag dupe, pink pig police car, Wasted death-switch, Mugging Spree route, Zach fourth victim, Tenebrae Lux shadow, Coil Raiden trap, tourist camera. Military hunt 30 Dec: still no verified naval, army or National Guard base; no new patch (1.003.001, 1.004 fake); swamp witch south of Hamlet, precise pin not verifiable; code 1999 lab real, Cuba expansion unverified. Right photo or none; credits in Extras only. Map tiles bundled locally, never downloaded."
+  "bytes": 45040657,
+  "sha256": "7b1b8ac8645e0f8811bc4bd7427c53cff073ec2918112ee68c0a7fe69deb7002",
+  "notes": "Android/Windows content update 31 Dec (v30 daily deep dive): 18 new cards and 8 new pins, 2,938 items / 2,411 pins, ticks preserved. New: Fleeca Ocean Beach vault glitch, soda-can stash dupe, Salton lockup garages, Gil Reynolds secret scene, matching hand tattoos, Mount Kalaga flag, Cal Piggsy tattoo, Tie Up Loose Ends, Ms Sharleen yard sale, Clumsy ATM Thieves and seven Vice City random events. Military hunt 31 Dec: still no verified naval, army or National Guard base; Mile Zero sole full base, Maroon Key only Air Force, 3 Coast Guard; no new patch (1.003.001, 1.004 fake), cheats 61. Right photo or none; credits in Extras only. Map tiles bundled locally, never downloaded."
 }
